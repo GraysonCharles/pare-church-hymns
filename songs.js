@@ -2566,10 +2566,10 @@ const songs = [
   
      {
         id: 400,
-        title: "Swi Vaana Vadori",
+        title: "Swi Vana Vadori",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-400.jpg",
-        searchText: "Swi Vaana Vadori"
+        searchText: "Swi Vana Vadori"
     },
      {
         id: 401,
