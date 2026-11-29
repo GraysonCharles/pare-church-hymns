@@ -1382,1255 +1382,1256 @@ const songs = [
     },
     {
         id: 231,
-        title: "",
+        title: "Rerehani Niye Ula",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-231.jpg",
-        searchText: ""
+        searchText: "Rerehani Niye Ula"
     },
     {
         id: 232,
-        title: "",
+        title: "Mwasemba Azi Yoo",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-232.jpg",
-        searchText: ""
+        searchText: "Mwasemba Azi Yoo"
     },
     {
         id: 233,
-        title: "",
+        title: "Sakame Ya Lute Lwedi",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-233.jpg",
-        searchText: ""
+        searchText: "Sakame Ya Lute Lwedi"
     },
     {
         id: 234,
-        title: "",
+        title: "Enifisa, Enifisa",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-234.jpg",
-        searchText: ""
+        searchText: "Enifisa, Enifisa"
     },
     {
         id: 235,
-        title: "",
+        title: "Mbonea Na Mhorere",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-235.jpg",
-        searchText: ""
+        searchText: "Mbonea Na Mhorere"
     },
     {
         id: 236,
-        title: "",
+        title: "Mi Ni Nzia Ya Idi",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-236.jpg",
-        searchText: ""
+        searchText: "Mi Ni Nzia Ya Idi"
     },
     {
         id: 237,
-        title: "",
+        title: "Mfumwa Belishaza He Mbao",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-237.jpg",
-        searchText: ""
+        searchText: "Mfumwa Belishaza He Mbao"
     },
     {
         id: 238,
-        title: "",
+        title: "He Masanga Visimbiko",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-238.jpg",
-        searchText: ""
+        searchText: "He Masanga Visimbiko"
     },
     {
         id: 239,
-        title: "",
+        title: "Kivoko Mfumwa Yesu",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-239.jpg",
-        searchText: ""
+        searchText: "Kivoko Mfumwa Yesu"
     },
     {
         id: 240,
-        title: "",
+        title: "Vaadivendo He Marago",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-240.jpg",
-        searchText: ""
+        searchText: "Vaadivendo He Marago"
     },
     {
         id: 241,
-        title: "",
+        title: "Mfumwa Nirongorira Nento",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-241.jpg",
-        searchText: ""
+        searchText: "Mfumwa Nirongorira Nento"
     },
     {
         id: 242,
-        title: "",
+        title: "Nifikie He Isanga",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-242.jpg",
-        searchText: ""
+        searchText: "Nifikie He Isanga"
     },
     {
         id: 243,
-        title: "",
+        title: "Kajana Ni Kakweni",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-243.jpg",
-        searchText: ""
+        searchText: "Kajana Ni Kakweni"
     },
     {
         id: 244,
-        title: "",
+        title: "We Ra Vava Uko Wanga",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-244.jpg",
-        searchText: ""
+        searchText: "We Ra Vava Uko Wanga"
     },
     {
         id: 245,
-        title: "",
+        title: "Yesu Ekokonta  Ngoro",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-245.jpg",
-        searchText: ""
+        searchText: "Yesu Ekokonta  Ngoro"
     },
     {
         id: 246,
-        title: "",
+        title: "Zo He Yesu Iko",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-246.jpg",
-        searchText: ""
+        searchText: "Zo He Yesu Iko"
     },
     {
         id: 247,
-        title: "",
+        title: "Varisha Veho Verinda",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-247.jpg",
-        searchText: ""
+        searchText: "Varisha Veho Verinda"
     },
     {
         id: 248,
-        title: "",
+        title: "Neki Kio Cha Mnane",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-248.jpg",
-        searchText: ""
+        searchText: "Neki Kio Cha Mnane"
     },
     {
         id: 249,
-        title: "",
+        title: "Tuimbe Lumbo",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-249.jpg",
-        searchText: ""
+        searchText: "Tuimbe Lumbo"
     },
-    {
+       {
         id: 250,
-        title: "",
+        title: "Mulwanieni Yesu",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-250.jpg",
-        searchText: ""
+        searchText: "Mulwanieni Yesu"
     },
     {
         id: 251,
-        title: "",
+        title: "Hena Mweta",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-251.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-250.jpg",
+        searchText: "Hena Mweta"
     },
     {
         id: 252,
-        title: "",
+        title: "Ukia He Msalaba",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-252.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-251.jpg",
+        searchText: "Ukraine He Msalaba"
     },
     {
         id: 253,
-        title: "",
+        title: "Hunduka, Hunduka",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-253.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-252.jpg",
+        searchText: "Hunduka, Hunduka"
     },
     {
         id: 254,
-        title: "",
+        title: "Yoa Eza Na Mavunde",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-254.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-253.jpg",
+        searchText: "Yoa Eza Na Mavunde"
     },
     {
         id: 255,
-        title: "",
+        title: "Ninekuariria Yesu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-255.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-254.jpg",
+        searchText: "Ninekuariria Yesu"
     },
     {
         id: 256,
-        title: "",
+        title: "Tuenda kumngiža Yesu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-256.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-255.jpg",
+        searchText: "Tuenda kumngoža Yesu"
     },
     {
         id: 257,
-        title: "",
+        title: "Vo Vehanda Mbeu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-257.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-256.jpg",
+        searchText: "Vo Vehanda Mbeu"
     },
     {
         id: 258,
-        title: "",
+        title: "Misi Yetu Midori",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-258.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-257.jpg",
+        searchText: "Misi Yetu Midori"
     },
     {
         id: 259,
-        title: "",
+        title: "Sikasonike He Mfumwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-259.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-258.jpg",
+        searchText: "Sikasonike He Mfumwa"
     },
     {
         id: 260,
-        title: "",
+        title: "Rereha Misi Ituzia",
+        subtitle: "",
+        image: "images/PARE CHURCH HYMNS-259.jpg",
+        searchText: "Rereha Misi Ituzia"
+    },
+     {
+        id: 261,
+        title: "Terežani Vantungwa",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-260.jpg",
-        searchText: ""
-    },
-    {
-        id: 261,
-        title: "",
-        subtitle: "",
-        image: "images/PARE CHURCH HYMNS-261.jpg",
-        searchText: ""
+        searchText: "Terežani Vantungwa"
     },
     {
         id: 262,
-        title: "",
+        title: "Navahache Mfumwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-262.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-260.jpg",
+        searchText: "Navahache Mfumwa"
     },
     {
         id: 263,
-        title: "",
+        title: "Mfumwa Ere Aha",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-263.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-261.jpg",
+        searchText: "Mfumwa Ere Aha"
     },
     {
         id: 264,
-        title: "",
+        title: "Mfumwa Yesu Tuzie",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-264.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-262.jpg",
+        searchText: "Mfumwa Yesu Tuzie"
     },
     {
         id: 265,
-        title: "",
+        title: "Mbonea Ya Mfumwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-265.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-263.jpg",
+        searchText: "Mbonea Ya Mfumwa"
     },
     {
         id: 266,
-        title: "",
+        title: "Murungu We Uko Wanga",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-266.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-264.jpg",
+        searchText: "Meringue We Uko Wanga"
     },
     {
         id: 267,
-        title: "",
+        title: "Murungu Tukuimbia",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-267.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-265.jpg",
+        searchText: "Murungu Tukuimbia"
     },
     {
         id: 268,
-        title: "",
+        title: "Togolani Mfumwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-268.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-266.jpg",
+        searchText: "Togolani Mfumwa"
     },
     {
         id: 269,
-        title: "",
+        title: "Tumtogoleni Murungu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-269.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-267.jpg",
+        searchText: "Tumtogoleni Murungu"
     },
     {
         id: 270,
-        title: "",
+        title: "Nikutogolisha Murungu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-270.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-268.jpg",
+        searchText: "Nikutogolisha Murungu"
     },
     {
         id: 271,
-        title: "",
+        title: "Nikukaza Mfumwa Murungu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-271.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-269.jpg",
+        searchText: "Nikukaza Mfumwa Murungu"
     },
     {
         id: 272,
-        title: "",
+        title: "Ngoro žetu Žizihirwe",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-272.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-270.jpg",
+        searchText: "Ngoro žetu Žizihirwe"
     },
     {
         id: 273,
-        title: "",
+        title: "We Murungu Vava",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-273.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-271.jpg",
+        searchText: "We Murungu Vava"
     },
     {
         id: 274,
-        title: "",
+        title: "Nifuma Wanga He M'rungu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-274.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-272.jpg",
+        searchText: "Nifuma Wanga He M'rungu"
     },
     {
         id: 275,
-        title: "",
+        title: "Mfumwa Wangu Nikukezya",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-275.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-273.jpg",
+        searchText: "Mfumwa Wangu Nikukezya"
     },
     {
         id: 276,
-        title: "",
+        title: "Mkari Mbaha Mfumwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-276.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-274.jpg",
+        searchText: "Mkari Mbaha Mfumwa"
     },
     {
         id: 277,
-        title: "",
+        title: "Zoni Varisha Tumange Tonga",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-277.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-275.jpg",
+        searchText: "Zoni Varisha Tumange Tonga"
     },
     {
         id: 278,
-        title: "",
+        title: "Hashosha Isukuži",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-278.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-276.jpg",
+        searchText: "Hashosha Isukuži"
     },
     {
         id: 279,
-        title: "",
+        title: "Vava Wetu Vana Vako",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-279.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-277.jpg",
+        searchText: "Vava Wetu Vana Vako"
     },
     {
         id: 280,
-        title: "",
+        title: "Nimzihirwa Mkiža Wangu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-280.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-278.jpg",
+        searchText: "Nimzihirwa Mkiža Wangu"
     },
     {
         id: 281,
-        title: "",
+        title: "We Ung'onji Yefwie",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-281.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-279.jpg",
+        searchText: "We Ung'onji Yefwie"
     },
     {
         id: 282,
-        title: "",
+        title: "Munaze Nywi Vana",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-282.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-280.jpg",
+        searchText: "Munaze Nywi Vana"
     },
     {
         id: 283,
-        title: "",
+        title: "Mutwingwa Wegwishiže",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-283.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-281.jpg",
+        searchText: "Mutwingwa Wegwishiže"
     },
     {
         id: 284,
-        title: "",
+        title: "Vantu Ngwa Va Yesu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-284.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-282.jpg",
+        searchText: "Vantu Ngwa Va Yesu"
     },
     {
         id: 285,
-        title: "",
+        title: "Kutege Ngoro Yangu ",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-285.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-283.jpg",
+        searchText: "Kutege Ngoro Yangu "
     },
     {
         id: 286,
-        title: "",
+        title: "Togolani Mfumwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-286.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-284.jpg",
+        searchText: "Togolani Mfumwa"
     },
     {
         id: 287,
-        title: "",
+        title: "Wedi Ni Yesu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-287.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-285.jpg",
+        searchText: "Wedi Ni Yesu"
     },
     {
         id: 288,
-        title: "",
+        title: "Kai Nina Ne Yesu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-288.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-286.jpg",
+        searchText: "Kai Nina Ne Yesu"
     },
     {
         id: 289,
-        title: "",
+        title: "Ninzihirwa Yesu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-289.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-287.jpg",
+        searchText: "Ninzihirwa Yesu"
     },
     {
         id: 290,
-        title: "",
+        title: "Murungu Eninkie Mbonea",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-290.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-288.jpg",
+        searchText: "Murungu Eninkie Mbonea"
     },
     {
         id: 291,
-        title: "",
+        title: "Tereža, Tereža",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-291.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-289.jpg",
+        searchText: "Tereža, Tereža"
     },
     {
         id: 292,
-        title: "",
+        title: "We 'Mbwie Wetu Wa Wanga",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-292.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-290.jpg",
+        searchText: "We 'Mbwie Wetu Wa Wanga"
     },
     {
         id: 293,
-        title: "",
+        title: "Yoo Ni Sabato",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-293.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-291.jpg",
+        searchText: "Yoo Ni Sabato"
     },
     {
         id: 294,
-        title: "",
+        title: "Ngoro Yangu Izihirwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-294.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-292.jpg",
+        searchText: "Ngoro Yangu Izihirwa"
     },
     {
         id: 295,
-        title: "",
+        title: "Rerehani Vantungwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-295.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-293.jpg",
+        searchText: "Rerehani Vantungwa"
     },
     {
         id: 296,
-        title: "",
+        title: "Izuva Likanagwi",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-296.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-294.jpg",
+        searchText: "Izuva Likanagwi"
     },
     {
         id: 297,
-        title: "",
+        title: "Vufumwa Vwa M'rungu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-297.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-295.jpg",
+        searchText: "Vufumwa Vwa M'rungu"
     },
     {
         id: 298,
-        title: "",
+        title: "Mkiža Yesu Eteta",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-298.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-296.jpg",
+        searchText: "Mkiža Yesu Eteta"
     },
     {
         id: 299,
-        title: "",
+        title: "Twazihirwa Cha He Avo",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-299.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-297.jpg",
+        searchText: "Twazihirwa Cha He Avo"
     },
     {
         id: 300,
-        title: "",
+        title: "Izuva La Mtaso Wetu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-300.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-298.jpg",
+        searchText: "Izuva La Mtaso Wetu"
     },
     {
         id: 301,
-        title: "",
+        title: "Musi Wa Sabato",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-301.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-299.jpg",
+        searchText: "Musi Wa Sabato"
     },
     {
         id: 302,
-        title: "",
+        title: "Murungu Mwarumba",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-302.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-300.jpg",
+        searchText: "Murungu Mwarumba"
     },
     {
         id: 303,
-        title: "",
+        title: "Mihemie Ya Murungu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-303.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-301.jpg",
+        searchText: "Mihemie Ya Murungu"
     },
     {
         id: 304,
-        title: "",
+        title: "Ni Ani Enitwaa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-304.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-302.jpg",
+        searchText: "Ni Ani Enitwaa"
     },
     {
         id: 305,
-        title: "",
+        title: "Ngoro Inevona Kaya",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-305.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-303.jpg",
+        searchText: "Ngoro Inevona Kaya"
     },
     {
         id: 306,
-        title: "",
+        title: "Nina Nkwina Niaroka",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-306.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-304.jpg",
+        searchText: "Nina Nkwina Niaroka"
     },
     {
         id: 307,
-        title: "",
+        title: "Yerusalemu Muzi Wejengiwe",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-307.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-305.jpg",
+        searchText: "Yerusalemu Muzi Wejengiwe"
     },
     {
         id: 308,
-        title: "",
+        title: "Turatera Momo Wako",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-308.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-306.jpg",
+        searchText: "Turatera Momo Wako"
     },
     {
         id: 309,
-        title: "",
+        title: "Mrisha Wangu Ni Yesu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-309.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-307.jpg",
+        searchText: "Mrisha Wangu Ni Yesu"
     },
     {
         id: 310,
-        title: "",
+        title: "Mwana Emkundisha Mkiža",
+        subtitle: "",
+        image: "images/PARE CHURCH HYMNS-308.jpg",
+        searchText: "Mwana Emkundisha Mkiža"
+    },
+    {
+        id: 311,
+        title: "Murungu Mbonea Yako",
+        subtitle: "",
+        image: "images/PARE CHURCH HYMNS-309.jpg",
+        searchText: "Murungu Mbonea Yako"
+    },
+    {
+        id: 312,
+        title: "Kaa Na Mbonea Yako",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-310.jpg",
-        searchText: ""
+        searchText: "Kaa Na Mbonea Yako"
     },
  {
-        id: 311,
-        title: "",
+        id: 313,
+        title: "Univoneie Yesu",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-311.jpg",
-        searchText: ""
+        searchText: "Univoneie Yesu"
     },
  {
-        id: 312,
-        title: "",
+        id: 314,
+        title: "Mfumwa Eneza Gumiriža",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-312.jpg",
-        searchText: ""
-    },
-{
-        id: 313,
-        title: "",
-        subtitle: "",
-        image: "images/PARE CHURCH HYMNS-313.jpg",
-        searchText: ""
-    },
-{
-        id: 314,
-        title: "",
-        subtitle: "",
-        image: "images/PARE CHURCH HYMNS-314.jpg",
-        searchText: ""
+        searchText: "Mfumwa Eneza Gumiriža"
     },
 {
         id: 315,
-        title: "",
+        title: "Ngoro Yangu Umtogole",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-315.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-313.jpg",
+        searchText: "Ngoro Yangu Umtogole"
     },
 {
         id: 316,
-        title: "",
+        title: "Yesu Mkiža Unijenje",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-316.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-314.jpg",
+        searchText: "Yesu Mkiža Unijenje"
     },
 {
         id: 317,
-        title: "",
+        title: "Musi Yesu Enezia",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-317.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-315.jpg",
+        searchText: "Musi Yesu Enezia"
     },
 {
         id: 318,
-        title: "",
+        title: "Tumkundishe Mnduu Wetu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-318.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-316.jpg",
+        searchText: "Tumkundishe Mnduu Wetu"
     },
 {
         id: 319,
-        title: "",
+        title: "Yesu Ni Nzinya Yangu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-319.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-317.jpg",
+        searchText: "Yesu Ni Nzinya Yangu"
     },
 {
         id: 320,
-        title: "",
+        title: "Iboma Langu Lukuta",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-320.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-318.jpg",
+        searchText: "Iboma Langu Lukuta"
     },
 {
         id: 321,
-        title: "",
+        title: "Yedi Ni Nyumba",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-321.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-319.jpg",
+        searchText: "Yedi Ni Nyumba"
     },
 {
         id: 322,
-        title: "",
+        title: "Yesu Niye Enirongorira",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-322.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-320.jpg",
+        searchText: "Yesu Niye Enirongorira"
     },
 {
         id: 323,
-        title: "",
+        title: "Mi Navo Vangu",
+        subtitle: "",
+        image: "images/PARE CHURCH HYMNS-321.jpg",
+        searchText: "Mi Navo Vangu"
+    },
+{
+        id: 324,
+        title: "Kianga He Ngoro",
+        subtitle: "",
+        image: "images/PARE CHURCH HYMNS-322.jpg",
+        searchText: "Kianga He Ngoro"
+    },
+{
+        id: 325,
+        title: "Kio Chagwi",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-323.jpg",
-        searchText: ""
-    },
-    {
-        id: 324,
-        title: "",
-        subtitle: "",
-        image: "images/PARE CHURCH HYMNS-324.jpg",
-        searchText: ""
-    },
-    {
-        id: 325,
-        title: "",
-        subtitle: "",
-        image: "images/PARE CHURCH HYMNS-325.jpg",
-        searchText: ""
+        searchText: "Kio Chagwi"
     },
     {
         id: 326,
-        title: "",
+        title: "Tehena Mburi Ndori",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-326.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-324.jpg",
+        searchText: "Tehena Mburi Ndori"
     },
     {
         id: 327,
-        title: "",
+        title: "Zo Mkiža Wangu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-327.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-325.jpg",
+        searchText: "Zo Mkiža Wangu"
     },
     {
         id: 328,
-        title: "",
+        title: "Nanga Sekina Nawe",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-328.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-326.jpg",
+        searchText: "Nanga Sekina Nawe"
     },
     {
         id: 329,
-        title: "",
+        title: "Aho Nekiježa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-329.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-327.jpg",
+        searchText: "Aho Nekiježa"
     },
     {
         id: 330,
-        title: "",
+        title: "Murungu Uturinde",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-330.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-328.jpg",
+        searchText: "Murungu Uturinde"
     },
     {
         id: 331,
-        title: "",
+        title: "Si Iti Ni Vadori Du",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-331.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-329.jpg",
+        searchText: "Si Iti Ni Vadori Du"
     },
     {
         id: 332,
-        title: "",
+        title: "Mfumwa Murungu Wetu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-332.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-330.jpg",
+        searchText: "Mfumwa Murungu Wetu"
     },
     {
         id: 333,
-        title: "",
+        title: "Uswi Twe Vana Va Murungu",
+        subtitle: "",
+        image: "images/PARE CHURCH HYMNS-331.jpg",
+        searchText: "Uswi Twe Vana Va Murungu"
+    },
+    {
+        id: 334,
+        title: "Utonga Hio We Mntambo",
+        subtitle: "",
+        image: "images/PARE CHURCH HYMNS-332.jpg",
+        searchText: "Utonga Hio We Mntambo"
+    },
+    {
+        id: 335,
+        title: "Kimwire Yesu",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-333.jpg",
-        searchText: ""
-    },
-     {
-        id: 334,
-        title: "",
-        subtitle: "",
-        image: "images/PARE CHURCH HYMNS-334.jpg",
-        searchText: ""
-    },
-     {
-        id: 335,
-        title: "",
-        subtitle: "",
-        image: "images/PARE CHURCH HYMNS-335.jpg",
-        searchText: ""
+        searchText: "Kimwire Yesu"
     },
      {
         id: 336,
-        title: "",
+        title: "Nanitonge, Nanitonge",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-336.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-334.jpg",
+        searchText: "Nanitonge, Nanitonge"
     },
      {
         id: 337,
-        title: "",
+        title: "Murungu Wetu Tukuzia",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-337.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-335.jpg",
+        searchText: "Murungu Wetu Tukuzia"
     },
      {
         id: 338,
-        title: "",
+        title: "We Mfumwa Wetu Yesu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-338.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-336.jpg",
+        searchText: "We Mfumwa Wetu Yesu"
     },
      {
         id: 339,
-        title: "",
+        title: "Ukutege Ngoro Yangu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-339.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-337.jpg",
+        searchText: "Ukutege Ngoro Yangu"
     },
      {
         id: 340,
-        title: "",
+        title: "Mfumwa Uturinganyiže",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-340.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-338.jpg",
+        searchText: "Mfumwa Uturinganyiže"
     },
      {
         id: 341,
-        title: "",
+        title: "Nabatizwa Nizihirwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-341.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-339.jpg",
+        searchText: "Nabatizwa Nizihirwa"
     },
      {
         id: 342,
-        title: "",
+        title: "Kukaa Na Murungu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-342.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-340.jpg",
+        searchText: "Kukaa Na Murungu"
     },
      {
         id: 343,
-        title: "",
+        title: "Nimzihirwa Mkiža Wangu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-343.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-341.jpg",
+        searchText: "Nimzihirwa Mkiža Wangu"
     },
      {
         id: 344,
-        title: "",
+        title: "E Aho He Ngoro Yangu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-344.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-342.jpg",
+        searchText: "E Aho He Ngoro Yangu"
     },
      {
         id: 345,
-        title: "",
+        title: "Ninekutogola Nikuimbie",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-345.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-343.jpg",
+        searchText: "Ninekutogola Nikuimbie"
     },
      {
         id: 346,
-        title: "",
+        title: "Vyose Vyekusikiža Vukiva",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-346.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-344.jpg",
+        searchText: "Vyose Vyekusikiža Vukiva"
     },
      {
         id: 347,
-        title: "",
+        title: "Wenirereha Mfumwa Wenimanya",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-347.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-345.jpg",
+        searchText: "Wenirereha Mfumwa Wenimanya"
     },
      {
         id: 348,
-        title: "",
+        title: "Sikamshige Murungu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-348.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-346.jpg",
+        searchText: "Sikamshige Murungu"
     },
      {
         id: 349,
-        title: "",
+        title: "Utukumbuke Yesu We",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-349.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-347.jpg",
+        searchText: "Utukumbuke Yesu We"
     },
      {
         id: 350,
-        title: "",
+        title: "Yesu Wangu Nikuagia",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-350.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-348.jpg",
+        searchText: "Yesu Wangu Nikuagia"
     },
      {
         id: 351,
-        title: "",
+        title: "We Kabumba Kuhužiže",
+        subtitle: "",
+        image: "images/PARE CHURCH HYMNS-349.jpg",
+        searchText: "We Kabumba Kuhužiže"
+    },
+     {
+        id: 352,
+        title: "Nekimkaža Mkiža",
+        subtitle: "",
+        image: "images/PARE CHURCH HYMNS-350.jpg",
+        searchText: "Nekimkaža Mkiža"
+    },
+     {
+        id: 353,
+        title: "Yesu U Nzia Ya Idi",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-351.jpg",
-        searchText: ""
-    },
-    {
-        id: 352,
-        title: "",
-        subtitle: "",
-        image: "images/PARE CHURCH HYMNS-352.jpg",
-        searchText: ""
-    },
-    {
-        id: 353,
-        title: "",
-        subtitle: "",
-        image: "images/PARE CHURCH HYMNS-353.jpg",
-        searchText: ""
+        searchText: "Yesu U Nzia Ya Idi"
     },
     {
         id: 354,
-        title: "",
+        title: "Wedi, Wedi, Wedisha",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-354.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-352.jpg",
+        searchText: "Wedi, Wedi, Wedisha"
     },
     {
         id: 355,
-        title: "",
+        title: "Kale Yesu Emogiwe",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-355.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-353.jpg",
+        searchText: "Kale Yesu Emogiwe"
     },
     {
         id: 356,
-        title: "",
+        title: "Mpeho Yedi Utuzie",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-356.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-354.jpg",
+        searchText: "Mpeho Yedi Utuzie"
     },
     {
         id: 357,
-        title: "",
+        title: "Kio Chedi Hahuža Chwi",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-357.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-355.jpg",
+        searchText: "Kio Chedi Hahuža Chwi"
     },
     {
         id: 358,
-        title: "",
+        title: "Mpeho Wedi Uze Hetu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-358.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-356.jpg",
+        searchText: "Mpeho Wedi Uze Hetu"
     },
     {
         id: 359,
-        title: "",
+        title: "Zihirwani Vantu Vose",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-359.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-357.jpg",
+        searchText: "Zihirwani Vantu Vose"
     },
     {
         id: 360,
-        title: "",
+        title: "Ula Emwarira Murungu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-360.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-358.jpg",
+        searchText: "Ula Emwarira Murungu"
     },
     {
         id: 361,
-        title: "",
+        title: "Sikushiga, Sikushiga",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-361.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-359.jpg",
+        searchText: "Sikushiga, Sikushiga"
     },
     {
         id: 362,
-        title: "",
+        title: "Nnemratera Yesu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-362.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-360.jpg",
+        searchText: "Nnemratera Yesu"
     },
     {
         id: 363,
-        title: "",
+        title: "Iki Navona Mituie",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-363.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-361.jpg",
+        searchText: "Iki Navona Mituie"
     },
     {
         id: 364,
-        title: "",
+        title: "Umwarire Mfumwa Ngoro",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-364.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-362.jpg",
+        searchText: "Umwarire Mfumwa Ngoro"
     },
     {
         id: 365,
-        title: "",
+        title: "Iki Kangi Nafikwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-365.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-363.jpg",
+        searchText: "Iki Kangi Nafikwa"
     },
     {
         id: 366,
-        title: "",
+        title: "Murungu Wa Si Na Wanga",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-366.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-364.jpg",
+        searchText: "Murungu Wa Si Na Wanga"
     },
     {
         id: 367,
-        title: "",
+        title: "Hala Nekishinjia",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-367.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-365.jpg",
+        searchText: "Hala Nekishinjia"
     },
     {
         id: 368,
-        title: "",
+        title: "Ngoro Yangu Uvuke",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-368.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-366.jpg",
+        searchText: "Ngoro Yangu Uvuke"
     },
     {
         id: 369,
-        title: "",
+        title: "Vose Turonga Ndimangwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-369.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-367.jpg",
+        searchText: "Vose Turonga Ndimangwa"
     },
     {
         id: 370,
-        title: "",
+        title: "Tongani Na Mhorere",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-370.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-368.jpg",
+        searchText: "Tongani Na Mhorere"
     },
     {
         id: 371,
-        title: "",
+        title: "Murungu Niye Lukundo",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-371.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-369.jpg",
+        searchText: "Murungu Niye Lukundo"
     },
     {
         id: 372,
-        title: "",
+        title: "Yesu Rongora",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-372.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-370.jpg",
+        searchText: "Yesu Rongora"
     },
     {
         id: 373,
-        title: "",
+        title: "Yesu Anakae NanywiHoziana Mesia",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-373.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-371.jpg",
+        searchText: "Yesu Anakae NanywiHoziana Mesia"
     },
     {
         id: 374,
-        title: "",
+        title: "Hoziana Mesia",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-374.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-372.jpg",
+        searchText: "Hoziana Mesia"
     },
     {
         id: 375,
-        title: "",
+        title: "Vukani Ambu Tutangwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-375.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-373.jpg",
+        searchText: "Vukani Ambu Tutangwa"
     },
     {
         id: 376,
-        title: "",
+        title: "Nikuzane Ze Nento",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-376.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-374.jpg",
+        searchText: "Nikuzane Ze Nento"
     },
     {
         id: 377,
-        title: "",
+        title: "Mwana Sion Uzihirwe",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-377.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-375.jpg",
+        searchText: "Mwana Sion Uzihirwe"
     },
     {
         id: 378,
-        title: "",
+        title: "Vakristo Vose Muzoche",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-378.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-376.jpg",
+        searchText: "Vakristo Vose Muzoche"
     },
     {
         id: 379,
-        title: "",
+        title: "Vanduu Musiheme",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-379.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-377.jpg",
+        searchText: "Vanduu Musiheme"
     },
     {
         id: 380,
-        title: "",
+        title: "Niendisha Kuhangia",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-380.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-378.jpg",
+        searchText: "Niendisha Kuhangia"
     },
     {
         id: 381,
-        title: "",
+        title: "Sa Vuntu Murungu Ekunda",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-381.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-379.jpg",
+        searchText: "Sa Vuntu Murungu Ekunda"
     },
     {
         id: 382,
-        title: "",
+        title: "Murungu Uremanyisha",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-382.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-380.jpg",
+        searchText: "Murungu Uremanyisha"
     },
     {
         id: 383,
-        title: "",
+        title: "Yee Kididi Kiziha",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-383.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-381.jpg",
+        searchText: "Yee Kididi Kiziha"
     },
     {
         id: 384,
-        title: "",
+        title: "Uko Hale Hena Kiža",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-384.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-382.jpg",
+        searchText: "Uko Hale Hena Kiža"
     },
     {
         id: 385,
-        title: "",
+        title: "Avuka He Vefwie  Haleluya",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-385.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-383.jpg",
+        searchText: "Avuka He Vefwie  Haleluya"
     },
     {
         id: 386,
-        title: "",
+        title: "Yee Ehanda Na Mashoži",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-386.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-384.jpg",
+        searchText: "Yee Ehanda Na Mashoži"
     },
     {
         id: 387,
-        title: "",
+        title: "Mfumwa Etuinka Izuva",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-387.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-385.jpg",
+        searchText: "Mfumwa Etuinka Izuva"
     },
     {
         id: 388,
-        title: "",
+        title: "Kyanga Chedi Cha Wanga",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-388.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-386.jpg",
+        searchText: "Kyanga Chedi Cha Wanga"
     },
     {
         id: 389,
-        title: "",
+        title: "Vanduu Ni Vani",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-389.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-387.jpg",
+        searchText: "Vanduu Ni Vani"
     },
     {
         id: 390,
-        title: "",
+        title: "Mfumwa Twakuetia",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-390.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-388.jpg",
+        searchText: "Mfumwa Twakuetia"
     },
     {
         id: 391,
-        title: "",
+        title: "Nienda Nifike Hafuhisha",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-391.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-389.jpg",
+        searchText: "Nienda Nifike Hafuhisha"
     },
     {
         id: 392,
-        title: "",
+        title: "Galilea, Galilea",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-392.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-390.jpg",
+        searchText: "Galilea, Galilea"
     },
     {
         id: 393,
-        title: "",
+        title: "Ninekukundisha Mzinya Wangu",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-393.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-391.jpg",
+        searchText: "Ninekukundisha Mzinya Wangu"
     },
     {
         id: 394,
-        title: "",
+        title: "Musi Wa Mfumwa",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-394.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-392.jpg",
+        searchText: "Musi Wa Mfumwa"
     },
     {
         id: 395,
-        title: "",
+        title: "Tuime Migunda",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-395.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-393.jpg",
+        searchText: "Tuime Migunda"
     },
     {
         id: 396,
-        title: "",
+        title: "Vava Mlanga Wanga",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-396.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-394.jpg",
+        searchText: "Vava Mlanga Wanga"
     },
     {
         id: 397,
-        title: "",
+        title: "Mavuri Avecha",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-397.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-395.jpg",
+        searchText: "Mavuri Avecha"
     },
     {
         id: 398,
-        title: "",
+        title: "He Mapara A Wanga",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-398.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-396.jpg",
+        searchText: "He Mapara A Wanga"
     },
     {
         id: 399,
-        title: "",
+        title: "Vakristo Vose Zoni Se",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-399.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-397.jpg",
+        searchText: "Vakristo Vose Zoni Se"
     },
-    {
+  
+     {
         id: 400,
-        title: "",
+        title: "Swi Vaana Vadori",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-400.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-401.jpg",
+        searchText: "Swi Vaana Vadori"
     },
      {
         id: 401,
-        title: "",
+        title: "Nitonga He Mkiža",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-401.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-402.jpg",
+        searchText: "Nitonga He Mkiža"
     },
      {
         id: 402,
-        title: "",
+        title: "Mfumwa Etutanga Yordani",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-402.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-403.jpg",
+        searchText: "Mfumwa Etutanga Yordani"
     },
      {
         id: 403,
-        title: "",
+        title: "Nafikwa Na Vya Isanga",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-403.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-404.jpg",
+        searchText: "Nafikwa Na Vya Isanga"
     },
      {
         id: 404,
-        title: "",
+        title: "Nienda Kutonga Wanga",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-404.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-405.jpg",
+        searchText: "Nienda Kutonga Wanga"
     },
      {
         id: 405,
-        title: "",
+        title: "Tereža Mtango Wa Mbonea",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-405.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-406.jpg",
+        searchText: "Tereža Mtango Wa Mbonea"
     },
      {
         id: 406,
-        title: "",
+        title: "Nekisononoye He Ngoro",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-406.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-407.jpg",
+        searchText: "Nekisononoye He Ngoro"
     },
      {
         id: 407,
-        title: "",
+        title: "Hena Ikamba Hala Sela",
         subtitle: "",
-        image: "images/PARE CHURCH HYMNS-407.jpg",
-        searchText: ""
+        image: "images/PARE CHURCH HYMNS-408.jpg",
+        searchText: "Hena Ikamba Hala Sela"
     },
      {
         id: 408,
-        title: "",
+        title: "Musi Mwe Neshinjie",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-408.jpg",
-        searchText: ""
+        searchText: "Musi Mwe Neshinjie"
     },
      {
         id: 409,
-        title: "",
+        title: "Sienda Vwedi Vwa Isanga",
         subtitle: "",
         image: "images/PARE CHURCH HYMNS-409.jpg",
-        searchText: ""
+        searchText: "Sienda Vwedi Vwa Isanga"
     }
 ];
